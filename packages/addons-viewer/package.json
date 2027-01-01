@@ -1,0 +1,98 @@
+{
+  "name": "@splatlabsgames/addons-viewer",
+  "version": "0.1.0",
+  "description": "Shows addons of Splat Labs: their pictures, sounds and scripts, on a canvas or as a React component.",
+  "keywords": [
+    "splat-labs",
+    "addon",
+    "viewer",
+    "canvas",
+    "sprites",
+    "react"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/splatlabsgames/addons-viewer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/splatlabsgames/addons-viewer.git",
+    "directory": "packages/addons-viewer"
+  },
+  "bugs": "https://github.com/splatlabsgames/addons-viewer/issues",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./react": "./src/react/index.ts",
+    "./styles.css": "./src/styles.css"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./react": {
+        "types": "./dist/react/index.d.ts",
+        "default": "./dist/react/index.js"
+      },
+      "./styles.css": "./dist/styles.css",
+      "./package.json": "./package.json"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.src.json",
+    "lint": "eslint src test example scripts",
+    "test": "node --import tsx --test test/*.test.ts test/*.test.tsx",
+    "example": "node scripts/example.mjs --open",
+    "smoke": "node scripts/smoke-packed.mjs",
+    "prepack": "pnpm build"
+  },
+  "dependencies": {
+    "@splatlabsgames/addon-format": "^0.1.1"
+  },
+  "peerDependencies": {
+    "@splatlabsgames/ui": ">=0.1.4",
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "peerDependenciesMeta": {
+    "@splatlabsgames/ui": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@splatlabsgames/ui": "0.1.4",
+    "@types/jsdom": "^28.0.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "jsdom": "^28.1.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "tsdown": "0.21.10",
+    "tsx": "^4.23.13",
+    "typescript": "^5"
+  }
+}

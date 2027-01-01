@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--
+      A strict policy, as a desktop app's page has. The viewer needs nothing
+      more than pictures and sounds from where the page says they are. (The
+      page itself fetches each addon.json and script, so it may connect.)
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'"
+    />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@splatlabsgames/addons-viewer: every kind of addon</title>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <div id="page"></div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

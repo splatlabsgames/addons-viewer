@@ -1,0 +1,42 @@
+/* The example page's own styles. The viewer and the parts bring theirs. */
+body {
+  margin: 0;
+  padding: 24px 16px 64px;
+  color: #07143f;
+  background: #f4f8fd;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+
+main {
+  display: grid;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.picks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.picks > label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.viewer {
+  overflow: hidden;
+  border: 2px solid #b6c9df;
+  border-radius: 14px;
+}
