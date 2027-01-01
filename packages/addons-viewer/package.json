@@ -1,6 +1,6 @@
 {
   "name": "@splatlabsgames/addons-viewer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shows addons of Splat Labs: their pictures, sounds and scripts, on a canvas or as a React component.",
   "keywords": [
     "splat-labs",
