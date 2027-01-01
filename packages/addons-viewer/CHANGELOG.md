@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Nothing in the viewer changed. This is the first release made by the
+  publishing workflow.
+
 ## 0.1.0 (2027-01-01)
 
 - The first version: `readViewed`, `createAddonView` and the drawing
